@@ -120,21 +120,32 @@ header .btn{white-space:nowrap;min-height:44px;font-size:16px;padding:8px 16px}
 </section>
 
 <style>
-.area{background:#4a3fa3;color:#fff;display:grid;gap:36px 72px}
-.area ul{list-style:none;margin:22px 0 0;padding:0}
-.towns{display:flex;flex-wrap:wrap;gap:6px 32px;font-weight:800;font-size:clamp(26px,3.6vw,42px);line-height:1.15;letter-spacing:-.015em}
-.area p{margin-top:18px}.area p+h2{margin-top:36px}.langs li{font-size:20px;font-weight:600;padding:12px 0;border-top:1px solid #8f86d6}
-.area h2{font-size:clamp(24px,2.6vw,30px)}
-@media(min-width:900px){.area{grid-template-columns:8fr 4fr}}
+.area{background:#4a3fa3;color:#fff;display:grid;grid-template-columns:minmax(0,1fr);gap:40px 64px}
+.area ul{list-style:none;margin:20px 0 0;padding:0}.area p{margin-top:18px}
+.towns{display:flex;flex-wrap:wrap;gap:6px 28px;font-weight:800;font-size:clamp(25px,3vw,36px);line-height:1.15;letter-spacing:-.015em}
+.area h2{font-size:clamp(24px,2.6vw,30px)}.area p+h2,.area ul+h2{margin-top:36px}.area .say2{font-size:20px;font-weight:600;display:flex;flex-wrap:wrap;gap:4px 24px}
+.area figure{margin:0}.map{display:block;width:100%;height:auto;border-radius:14px}.area figcaption{margin-top:10px;font-size:15px}
+.map text{font:600 14px "Atkinson Hyperlegible Next","Noto Sans Armenian",Verdana,sans-serif}.lab{fill:#fff;stroke:#3b3190;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}.map .ref text{font-weight:400;font-size:12.5px;fill:#d9d4fa}
+.sweep{transform-origin:260px 203px}.sweep.go2{animation:turn 4.5s ease-in-out}@keyframes turn{to{transform:rotate(360deg)}}
+@media(min-width:900px){.area{grid-template-columns:1fr 1fr;align-items:center}}
 </style>
 <section class="band area" id="area">
   <div><h2>Communities we serve</h2>
-    <ul class="towns"><li>Pasadena</li><li>Glendale</li><li>Monrovia</li><li>Duarte</li><li>East Los Angeles</li></ul>
-    <p>We also help older adults in nearby communities. If you don’t see your city, please call and ask.</p>
+    <ul class="towns"><li>Pasadena</li><li>Glendale</li><li>Burbank</li><li>Northridge</li><li>Monrovia</li><li>Duarte</li><li>East Los Angeles</li></ul>
+    <p>We also help people in nearby communities. If you don’t see your city, please call and ask.</p>
     <h2>Health plans we work with</h2>
-    <ul class="towns"><li>L.A. Care</li><li>Health Net</li></ul></div>
-  <div><h2>Languages we speak</h2>
-    <ul class="langs"><li>English</li><li lang="es">Hablamos español</li><li lang="hy">Խոսում ենք հայերեն</li></ul></div>
+    <ul class="towns"><li>L.A. Care</li><li>Health Net</li></ul>
+    <h2>Languages we speak</h2>
+    <ul class="say2 langs"><li>English</li><li lang="es">Español</li><li lang="hy">Հայերեն</li></ul></div>
+  <figure><svg class="map" viewBox="72 32 376 342" role="img" aria-label="Map of the Los Angeles area. A circle covers Northridge, Burbank, Glendale, Pasadena, Monrovia, Duarte and East Los Angeles. Our office is in Arcadia.">
+      <path d="M72 32h376v342H72z" fill="#332a78"/>
+      <g fill="#5d51b9" stroke="#8a80d8" stroke-width="1"><path d="M-80 61L-80 46L-80 12L-80 -80L-39 -80L70 92L80 139L63 142L63 181L5 181L-67 234L-68 251L-80 221L-80 220L-80 194L-80 124L-80 119L-80 93L-80 95L-80 63L-80 61z"/><path d="M538 -80L555 -80L553 -80L562 -80L545 -80L553 -80L640 -80L640 -14L640 15L640 18L640 68L640 77L640 104L640 128L640 160L640 169L640 179L640 199L640 218L640 232L640 233L640 258L640 274L640 275L640 267L640 266L640 258L589 258L589 284L565 294L564 320L543 321L535 351L482 308L473 291L490 264L507 265L533 182L548 112L545 83L538 -43L538 -80z"/><path d="M325 425L335 416L339 390L366 350L392 331L392 308L482 308L535 351L579 409L599 416L601 443L628 447L640 473L611 520L613 520L579 520L572 520L555 520L529 520L514 520L482 520L438 511L414 503L380 475L349 443L325 425z"/><path d="M640 232L640 261L640 318L640 328L640 355L640 358L640 383L640 415L640 451L640 457L640 511L640 520L613 520L611 520L640 473L628 447L601 443L599 416L579 409L535 351L543 321L564 320L565 294L589 284L589 258L640 258L640 266L640 267L640 275L640 274L640 258L640 233L640 232z"/></g><path d="M-39 -80L-26 -80L225 -80L538 -80L538 -43L545 83L548 112L533 182L507 265L490 264L473 291L482 308L392 308L392 331L366 350L339 390L335 416L325 425L296 413L293 436L257 447L226 440L209 428L184 425L177 406L192 390L194 369L170 311L151 280L122 255L63 255L25 259L-2 276L-26 258L-68 251L-67 234L5 181L63 181L63 142L80 139L70 92L-39 -80z" fill="#695dc6" stroke="#a49bea" stroke-width="1.5"/>
+      <g fill="none" stroke="#ffa05c"><circle cx="260" cy="203" r="152" stroke-width="3" fill="#ffa05c" fill-opacity=".16"/><circle cx="260" cy="203" r="101" opacity=".6"/><circle cx="260" cy="203" r="51" opacity=".6"/></g>
+      <linearGradient id="sw" gradientUnits="userSpaceOnUse" x1="260" y1="100" x2="165" y2="150"><stop stop-color="#ffa05c" stop-opacity=".65"/><stop offset="1" stop-color="#ffa05c" stop-opacity="0"/></linearGradient><g class="sweep"><path d="M260 203V51A152 152 0 0 0 128.4 127.0z" fill="url(#sw)"/></g>
+      <g fill="#fff"><circle cx="128" cy="141" r="5"/><circle cx="233" cy="174" r="5"/><circle cx="259" cy="196" r="5"/><circle cx="311" cy="193" r="5"/><circle cx="379" cy="195" r="5"/><circle cx="390" cy="197" r="5"/><circle cx="298" cy="264" r="5"/></g><circle cx="366" cy="216" r="7" fill="#ffa05c" stroke="#fff" stroke-width="2.5"/>
+      <g class="lab"><text x="120" y="130" text-anchor="start">Northridge</text><text x="225" y="171" text-anchor="end">Burbank</text><text x="250" y="204" text-anchor="end">Glendale</text><text x="311" y="212" text-anchor="middle">Pasadena</text><text x="376" y="184" text-anchor="middle">Monrovia</text><text x="398" y="202" text-anchor="start">Duarte</text><text x="307" y="269" text-anchor="start">East Los Angeles</text><text x="366" y="238" text-anchor="middle" fill="#ffd2ae">Our office</text></g>
+      <circle cx="264" cy="247" r="2.5" fill="#d9d4fa"/><g class="ref"><text x="257" y="251" text-anchor="end">Downtown LA</text><text x="132" y="330" text-anchor="middle">Pacific Ocean</text></g>
+    </svg><figcaption>The circle shows our general area, not an exact boundary.</figcaption></figure>
 </section>
 
 <style>
@@ -218,6 +229,22 @@ fieldset+fieldset{margin-top:28px}
 </section>
 
 <style>
+.ex{background:var(--sky)}.ex>p{margin-top:14px}
+.ex div{display:grid;gap:32px 44px;margin-top:34px}.ex article{border-top:3px solid var(--ink);padding-top:16px}
+.ex article h3{font-size:22px}.ex article p{margin-top:10px}
+@media(min-width:860px){.ex div{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="band ex" id="examples">
+  <h2>What this can look like</h2>
+  <p>These are made-up examples, not real members. They show the kind of help a care manager can give.</p>
+  <div>
+    <article><h3>Coming home after a fall</h3><p>A woman who lives alone is leaving the hospital. Her care manager goes over the discharge papers with her, sets up her follow-up visit and a ride, and looks into help at home.</p></article>
+    <article><h3>Too many doctors to track</h3><p>A man with diabetes and heart disease sees four doctors. His care manager puts his appointments on one list, shares updates between offices, and helps him write down questions for his next visit.</p></article>
+    <article><h3>A daughter who needs support</h3><p>A daughter cares for her father, who has memory loss and speaks mostly Armenian. The care manager talks with them in Armenian and looks for day programs and in-home care.</p></article>
+  </div>
+</section>
+
+<style>
 .refer{background:#4a3fa3;color:#fff}
 .rg{display:grid;gap:36px 72px}
 .refer p{margin-top:14px}
@@ -268,13 +295,14 @@ Referred by (name, organization, phone, fax):</pre>
   <h2>Common questions</h2>
   <dl>
     <div><dt>Does it cost anything?</dt><dd>No. ECM is a <span class="nb">Medi-Cal</span> benefit, and there is no cost to members who are approved.</dd></div>
-    <div><dt>Who do you work with?</dt><dd>Older adults with <span class="nb">Medi-Cal</span> in Pasadena, Glendale, Monrovia, Duarte, East Los Angeles and nearby communities. We also talk with the family members who help them.</dd></div>
+    <div><dt>Who do you work with?</dt><dd>Mostly older adults with <span class="nb">Medi-Cal</span>, and the family members who help them. We work in Pasadena, Glendale, Burbank, Northridge, Monrovia, Duarte, East Los Angeles and nearby communities.</dd></div>
+    <div><dt>Is there a minimum age?</dt><dd>No. Most of the people we help are older adults, but there is no minimum age. Call us and tell us about your situation.</dd></div>
     <div><dt>Which health plans do you work with?</dt><dd>L.A. Care and Health Net <span class="nb">Medi-Cal</span> plans. If you have a different plan, call that plan and ask about ECM.</dd></div>
     <div><dt>Can I speak with you in my language?</dt><dd>We work in English, Spanish and Armenian. Tell us which one you prefer when you call.</dd></div>
     <div><dt>Will I lose my doctor?</dt><dd>No. ECM is added to the care you already have. Your care manager works with your doctors and does not replace them.</dd></div>
     <div><dt>Do I have to join?</dt><dd>No. ECM is your choice. You can say no, and you can stop at any time without losing your <span class="nb">Medi-Cal</span>.</dd></div>
     <div><dt>Can I ask for ECM for a family member?</dt><dd>Yes. Families can ask on a member’s behalf. We will need the member’s agreement before we begin.</dd></div>
-    <div><dt>What if I have both Medicare and <span class="nb">Medi-Cal</span>?</dt><dd>It depends on your plan, which may already give you a care manager. Call us with your plan’s name and we can help you find out.</dd></div>
+    <div><dt>What if I have both Medicare and <span class="nb">Medi-Cal</span>?</dt><dd>You can still call us. We work with people who have both. Some Medicare plans already include a care manager, so have your plan’s name ready and we can check with you.</dd></div>
     <div><dt>What if I’m not in a <span class="nb">Medi-Cal</span> health plan?</dt><dd>ECM is only offered through <span class="nb">Medi-Cal</span> managed care plans. If you don’t know what you have, your <span class="nb">Medi-Cal</span> and plan cards are the best place to look.</dd></div>
   </dl>
 </section>
@@ -288,7 +316,7 @@ Referred by (name, organization, phone, fax):</pre>
 .sos{max-width:none!important;border-top:2px solid var(--ink);padding-top:18px}
 @media(min-width:900px){.end{grid-template-columns:1fr auto;align-items:end}.sos,.reach{grid-column:1/-1}}
 footer{background:#211a4d;color:#f1effc;font-size:15px;display:grid;gap:22px 72px;padding-block:44px!important}
-footer strong{font-size:18px}
+footer strong{font-size:18px}.priv{border-top:1px solid #5a5290;padding-top:18px;max-width:none}@media(min-width:800px){.priv{grid-column:1/-1}}
 @media(min-width:800px){footer{grid-template-columns:1fr 2fr}}
 </style>
 <section class="band end" id="contact">
@@ -297,7 +325,7 @@ footer strong{font-size:18px}
   <dl class="reach">
     <div><dt>Fax</dt><dd>626-447-0403</dd></div>
     <div><dt>Office</dt><dd>60 E Live Oak Ave<br>Arcadia, CA 91006</dd><dd class="sm"><a href="https://www.google.com/maps/search/?api=1&amp;query=60+E+Live+Oak+Ave%2C+Arcadia%2C+CA+91006">Get directions</a></dd></div>
-    <div><dt>Before you come by</dt><dd class="sm">Please call first so the right person is there to meet you.</dd></div>
+    <div><dt>Hours</dt><dd>Monday to Saturday<br>9 AM to 5 PM</dd><dd class="sm">Please call before you visit.</dd></div>
   </dl>
   <p class="sos"><strong>In an emergency, call 911.</strong> For a mental health or substance use crisis, call or text 988, any time.</p>
 </section>
@@ -305,6 +333,7 @@ footer strong{font-size:18px}
 <footer class="band">
   <div><strong>Nexus Healthcare Management INC</strong><br><span>Phone</span> 626-348-2116<br><span>Fax</span> 626-447-0403<br>60 E Live Oak Ave, Arcadia, CA 91006</div>
   <p>Nexus Healthcare Management INC provides care coordination for older adults in the Los Angeles area. It does not replace medical care or give medical advice. <span class="nb">Medi-Cal</span> health plans decide ECM eligibility. Read about ECM from the <a href="https://www.dhcs.ca.gov/">California Department of Health Care Services</a>.<br><br>© 2026 Nexus Healthcare Management INC</p>
+  <p class="priv">This website does not ask for your personal or health information. Your language choice is saved only on your device. The companies that host this site and its fonts may see basic technical details, such as your IP address.</p>
 </footer>
 
 <script>
@@ -312,6 +341,27 @@ footer strong{font-size:18px}
   // Translations: [English, Spanish, Armenian]. Text on the page is matched by its English wording,
   // so if you change an English sentence above, change it here too.
   const TR=[
+["We also help people in nearby communities. If you don’t see your city, please call and ask.", "También ayudamos a personas de comunidades cercanas. Si no ve su ciudad, llámenos y pregunte.", "Մենք օգնում ենք նաև մոտակա համայնքների բնակիչներին։ Եթե ձեր քաղաքը չեք տեսնում, զանգահարեք և հարցրեք։"],
+["Our office", "Nuestra oficina", "Մեր գրասենյակը"],
+["Downtown LA", "Centro de L.A.", "Լ.Ա. կենտրոն"],
+["Pacific Ocean", "Océano Pacífico", "Օվկիանոս"],
+["The circle shows our general area, not an exact boundary.", "El círculo muestra nuestra área general, no un límite exacto.", "Շրջանը ցույց է տալիս մեր ընդհանուր տարածքը, ոչ թե ճշգրիտ սահմանը։"],
+["What this can look like", "Cómo puede ser esta ayuda", "Ինչպիսին կարող է լինել այս օգնությունը"],
+["These are made-up examples, not real members. They show the kind of help a care manager can give.", "Estos son ejemplos inventados, no miembros reales. Muestran el tipo de ayuda que puede dar un administrador de atención.", "Սրանք հորինված օրինակներ են, ոչ թե իրական անդամներ։ Դրանք ցույց են տալիս, թե ինչ օգնություն կարող է տալ խնամքի համակարգողը։"],
+["Coming home after a fall", "Volver a casa después de una caída", "Վերադարձ տուն ընկնելուց հետո"],
+["A woman who lives alone is leaving the hospital. Her care manager goes over the discharge papers with her, sets up her follow-up visit and a ride, and looks into help at home.", "Una mujer que vive sola sale del hospital. Su administrador de atención repasa con ella los papeles de alta, programa su cita de seguimiento y el transporte, y busca ayuda en el hogar.", "Միայնակ ապրող մի կին դուրս է գրվում հիվանդանոցից։ Խնամքի համակարգողը նրա հետ նայում է դուրսգրման փաստաթղթերը, կազմակերպում է հաջորդ այցն ու երթևեկությունը և փնտրում է տնային օգնություն։"],
+["Too many doctors to track", "Demasiados médicos que coordinar", "Չափազանց շատ բժիշկներ"],
+["A man with diabetes and heart disease sees four doctors. His care manager puts his appointments on one list, shares updates between offices, and helps him write down questions for his next visit.", "Un hombre con diabetes y una enfermedad del corazón ve a cuatro médicos. Su administrador de atención pone sus citas en una sola lista, comparte información entre los consultorios y le ayuda a anotar preguntas para su próxima cita.", "Շաքարային դիաբետ և սրտի հիվանդություն ունեցող մի տղամարդ այցելում է չորս բժշկի։ Խնամքի համակարգողը նրա այցերը մեկ ցուցակում է հավաքում, տեղեկություններ է փոխանցում բժիշկների միջև և օգնում է գրի առնել հաջորդ այցի հարցերը։"],
+["A daughter who needs support", "Una hija que necesita apoyo", "Դուստր, որին աջակցություն է պետք"],
+["A daughter cares for her father, who has memory loss and speaks mostly Armenian. The care manager talks with them in Armenian and looks for day programs and in-home care.", "Una hija cuida a su padre, que tiene pérdida de memoria y habla sobre todo armenio. El administrador de atención habla con ellos en armenio y busca programas de día y cuidado en el hogar.", "Դուստրը խնամում է հորը, որը հիշողության խնդիրներ ունի և հիմնականում հայերեն է խոսում։ Խնամքի համակարգողը նրանց հետ հայերեն է խոսում և փնտրում է ցերեկային ծրագրեր և տնային խնամք։"],
+["Hours", "Horario", "Աշխատանքային ժամեր"],
+["Monday to Saturday<br>9 AM to 5 PM", "Lunes a sábado<br>9 AM a 5 PM", "Երկուշաբթի–շաբաթ<br>9:00–17:00"],
+["Please call before you visit.", "Llame antes de venir.", "Խնդրում ենք զանգահարել նախքան այցելելը։"],
+["Mostly older adults with Medi-Cal, and the family members who help them. We work in Pasadena, Glendale, Burbank, Northridge, Monrovia, Duarte, East Los Angeles and nearby communities.", "Principalmente con adultos mayores que tienen Medi-Cal y con los familiares que les ayudan. Trabajamos en Pasadena, Glendale, Burbank, Northridge, Monrovia, Duarte, East Los Angeles y comunidades cercanas.", "Հիմնականում Medi-Cal ունեցող տարեցների և նրանց օգնող ընտանիքի անդամների հետ։ Աշխատում ենք Pasadena, Glendale, Burbank, Northridge, Monrovia, Duarte, East Los Angeles և մոտակա համայնքներում։"],
+["Is there a minimum age?", "¿Hay una edad mínima?", "Կա՞ նվազագույն տարիք"],
+["No. Most of the people we help are older adults, but there is no minimum age. Call us and tell us about your situation.", "No. La mayoría de las personas a quienes ayudamos son adultos mayores, pero no hay edad mínima. Llámenos y cuéntenos su situación.", "Ոչ։ Մեր օգնությունը ստացողների մեծ մասը տարեցներ են, բայց նվազագույն տարիք չկա։ Զանգահարեք և պատմեք ձեր իրավիճակի մասին։"],
+["You can still call us. We work with people who have both. Some Medicare plans already include a care manager, so have your plan’s name ready and we can check with you.", "También puede llamarnos. Trabajamos con personas que tienen ambos. Algunos planes de Medicare ya incluyen un administrador de atención, así que tenga a la mano el nombre de su plan y lo revisamos con usted.", "Դուք նույնպես կարող եք զանգահարել մեզ։ Մենք աշխատում ենք երկուսն էլ ունեցող մարդկանց հետ։ Medicare-ի որոշ ծրագրեր արդեն ներառում են խնամքի համակարգող, ուստի պատրաստ ունեցեք ձեր ծրագրի անունը, և մենք ձեզ հետ կստուգենք։"],
+["This website does not ask for your personal or health information. Your language choice is saved only on your device. The companies that host this site and its fonts may see basic technical details, such as your IP address.", "Este sitio web no le pide información personal ni de salud. El idioma que elija se guarda solo en su dispositivo. Las empresas que alojan este sitio y sus fuentes pueden ver datos técnicos básicos, como su dirección IP.", "Այս կայքը չի խնդրում ձեր անձնական կամ առողջական տվյալները։ Ձեր ընտրած լեզուն պահվում է միայն ձեր սարքում։ Կայքն ու տառատեսակները տրամադրող ընկերությունները կարող են տեսնել հիմնական տեխնիկական տվյալներ, օրինակ՝ ձեր IP հասցեն։"],
 ["What we do", "Qué hacemos", "Ծառայություններ"],
 ["Who qualifies", "Quién califica", "Ով կարող է"],
 ["How to start", "Cómo empezar", "Ինչպես սկսել"],
@@ -328,7 +378,6 @@ footer strong{font-size:18px}
 ["Home", "Casa", "Տուն"],
 ["Your ride", "Su transporte", "Փոխադրում"],
 ["Communities we serve", "Comunidades que atendemos", "Համայնքները, որոնց ծառայում ենք"],
-["We also help older adults in nearby communities. If you don’t see your city, please call and ask.", "También ayudamos a adultos mayores en comunidades cercanas. Si no ve su ciudad, llámenos y pregunte.", "Մենք օգնում ենք նաև մոտակա համայնքների տարեցներին։ Եթե ձեր քաղաքը չեք տեսնում, զանգահարեք և հարցրեք:"],
 ["Languages we speak", "Idiomas que hablamos", "Լեզուները, որոնցով խոսում ենք"],
 ["Health plans we work with", "Planes de salud con los que trabajamos", "Առողջապահական ծրագրերը, որոնց հետ աշխատում ենք"],
 ["What your care manager does", "Qué hace su administrador de atención", "Ինչ է անում ձեր խնամքի համակարգողը"],
@@ -385,7 +434,6 @@ footer strong{font-size:18px}
 ["Does it cost anything?", "¿Tiene algún costo?", "Վճարովի՞ է"],
 ["No. ECM is a Medi-Cal benefit, and there is no cost to members who are approved.", "No. ECM es un beneficio de Medi-Cal y no tiene costo para los miembros aprobados.", "Ոչ։ ECM-ը Medi-Cal-ի նպաստ է և անվճար է հաստատված անդամների համար:"],
 ["Who do you work with?", "¿Con quién trabajan?", "Ո՞ւմ հետ եք աշխատում"],
-["Older adults with Medi-Cal in Pasadena, Glendale, Monrovia, Duarte, East Los Angeles and nearby communities. We also talk with the family members who help them.", "Con adultos mayores que tienen Medi-Cal en Pasadena, Glendale, Monrovia, Duarte, East Los Angeles y comunidades cercanas. También hablamos con los familiares que les ayudan.", "Medi-Cal ունեցող տարեցների հետ Pasadena-ում, Glendale-ում, Monrovia-ում, Duarte-ում, East Los Angeles-ում և մոտակա համայնքներում։ Խոսում ենք նաև նրանց օգնող ընտանիքի անդամների հետ։"],
 ["Which health plans do you work with?", "¿Con qué planes de salud trabajan?", "Ո՞ր առողջապահական ծրագրերի հետ եք աշխատում"],
 ["L.A. Care and Health Net Medi-Cal plans. If you have a different plan, call that plan and ask about ECM.", "Con los planes de Medi-Cal de L.A. Care y Health Net. Si tiene otro plan, llame a ese plan y pregunte por ECM.", "L.A. Care-ի և Health Net-ի Medi-Cal ծրագրերի հետ։ Եթե այլ ծրագիր ունեք, զանգահարեք այդ ծրագրին և հարցրեք ECM-ի մասին։"],
 ["Can I speak with you in my language?", "¿Puedo hablar con ustedes en mi idioma?", "Կարո՞ղ եմ խոսել իմ լեզվով"],
@@ -397,15 +445,12 @@ footer strong{font-size:18px}
 ["Can I ask for ECM for a family member?", "¿Puedo pedir ECM para un familiar?", "Կարո՞ղ եմ դիմել ընտանիքի անդամի համար"],
 ["Yes. Families can ask on a member’s behalf. We will need the member’s agreement before we begin.", "Sí. La familia puede pedirlo en nombre del miembro. Necesitaremos el consentimiento del miembro antes de empezar.", "Այո։ Ընտանիքը կարող է դիմել անդամի անունից: Սկսելուց առաջ մեզ անհրաժեշտ կլինի անդամի համաձայնությունը։"],
 ["What if I have both Medicare and Medi-Cal?", "¿Y si tengo Medicare y Medi-Cal?", "Իսկ եթե ունեմ և՛ Medicare, և՛ Medi-Cal"],
-["It depends on your plan, which may already give you a care manager. Call us with your plan’s name and we can help you find out.", "Depende de su plan, que quizá ya le ofrece un administrador de atención. Llámenos con el nombre de su plan y le ayudamos a averiguarlo.", "Դա կախված է ձեր ծրագրից, որը գուցե արդեն տրամադրում է խնամքի համակարգող։ Զանգահարեք և ասեք ձեր ծրագրի անունը, և մենք կօգնենք պարզել։"],
 ["What if I’m not in a Medi-Cal health plan?", "¿Y si no tengo un plan de salud de Medi-Cal?", "Իսկ եթե Medi-Cal առողջապահական ծրագրում չեմ"],
 ["ECM is only offered through Medi-Cal managed care plans. If you don’t know what you have, your Medi-Cal and plan cards are the best place to look.", "ECM solo se ofrece a través de los planes de atención administrada de Medi-Cal. Si no sabe qué tiene, lo mejor es revisar su tarjeta de Medi-Cal y la de su plan.", "ECM-ը տրամադրվում է միայն Medi-Cal-ի կառավարվող խնամքի ծրագրերի միջոցով։ Եթե չգիտեք, թե ինչ ունեք, նայեք ձեր Medi-Cal-ի և ծրագրի քարտերը։"],
 ["Contact us", "Contáctenos", "Կապվեք մեզ հետ"],
 ["Call for yourself or for an older adult you care about, in English, Spanish or Armenian.", "Llame para usted o para un adulto mayor que le importa, en inglés, español o armenio.", "Զանգահարեք ձեզ կամ ձեզ համար թանկ տարեց մարդու համար՝ անգլերեն, իսպաներեն կամ հայերեն։"],
 ["Office", "Oficina", "Գրասենյակ"],
 ["Get directions", "Cómo llegar", "Ինչպես հասնել"],
-["Before you come by", "Antes de venir", "Նախքան այցելելը"],
-["Please call first so the right person is there to meet you.", "Llame primero para que la persona indicada esté ahí para recibirle.", "Խնդրում ենք նախ զանգահարել, որպեսզի համապատասխան աշխատակիցը տեղում լինի։"],
 ["<strong>In an emergency, call 911.<\/strong> For a mental health or substance use crisis, call or text 988, any time.", "<strong>En una emergencia, llame al 911.<\/strong> Para una crisis de salud mental o de consumo de sustancias, llame o envíe un mensaje de texto al 988, a cualquier hora.", "<strong>Արտակարգ իրավիճակում զանգահարեք 911։<\/strong> Հոգեկան առողջության կամ թմրանյութերի ու ալկոհոլի օգտագործման ճգնաժամի դեպքում ցանկացած ժամի զանգահարեք կամ գրեք 988։"],
 ["Nexus Healthcare Management INC provides care coordination for older adults in the Los Angeles area. It does not replace medical care or give medical advice. Medi-Cal health plans decide ECM eligibility. Read about ECM from the <a href=\"https://www.dhcs.ca.gov/\">California Department of Health Care Services<\/a>.<br><br>© 2026 Nexus Healthcare Management INC", "Nexus Healthcare Management INC ofrece coordinación de atención para adultos mayores en el área de Los Ángeles. No reemplaza la atención médica ni da consejos médicos. Los planes de salud de Medi-Cal deciden quién califica para ECM. Lea sobre ECM en el <a href=\"https://www.dhcs.ca.gov/\">Departamento de Servicios de Atención Médica de California<\/a>.<br><br>© 2026 Nexus Healthcare Management INC", "Nexus Healthcare Management INC-ը տրամադրում է խնամքի համակարգում Լոս Անջելեսի շրջանի տարեցների համար: Այն չի փոխարինում բժշկական օգնությանը և բժշկական խորհուրդներ չի տալիս։ ECM-ի համապատասխանությունը որոշում են Medi-Cal առողջապահական ծրագրերը։ ECM-ի մասին կարդացեք <a href=\"https://www.dhcs.ca.gov/\">Կալիֆոռնիայի առողջապահական ծառայությունների դեպարտամենտի<\/a> կայքում։<br><br>© 2026 Nexus Healthcare Management INC"]
 ];
@@ -414,7 +459,7 @@ footer strong{font-size:18px}
   const dict=new Map(TR.map(t=>[t[0],t])), tr=k=>dict.get(k)?.[{en:0,es:1,hy:2}[lang]]??k;
   const nb=h=>h.replace(/Medi-Cal/g,'<span class="nb">Medi-Cal</span>'), flat=h=>h.replace(/<span class="nb">(.*?)<\/span>/g,'$1').replace(/\s+/g,' ').trim();
   const spots=[];
-  for(const e of document.querySelectorAll('h1,h2,h3,p,dt,dd,small,legend,label span,a,button,strong,footer div span,.scene text')){
+  for(const e of document.querySelectorAll('h1,h2,h3,p,dt,dd,small,legend,label span,a,button,strong,footer div span,svg text,figcaption')){
     if(e.closest('[data-lang]')||e.id==='ah'||e.id==='ap'||spots.some(x=>x[0].contains(e)))continue;
     const k=flat(e.innerHTML); if(dict.has(k))spots.push([e,k]);
   }
@@ -441,6 +486,8 @@ footer strong{font-size:18px}
   boxes.forEach(b=>b.addEventListener('change',show));
   hot?.snapshot?.(()=>({on:boxes.filter(b=>b.checked).map(b=>b.id)}));
   hot?.ready?hot.ready(start):start(hot?.data);
+  // Map: one radar sweep when the map comes into view
+  const sw=document.querySelector('.sweep'), seen=new IntersectionObserver(x=>{if(x[0].isIntersecting){sw.classList.add('go2');seen.disconnect()}},{threshold:.4});seen.observe(document.querySelector('.map'));
   $('cp').addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText($('tpl').textContent);$('cm').textContent=tr('Copied. Paste it into your fax or letter.')}
     catch{const r=document.createRange();r.selectNodeContents($('tpl'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cm').textContent=tr('Selected. Press Ctrl+C or Command+C to copy.')}
