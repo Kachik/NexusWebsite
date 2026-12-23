@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Healthcare Management</title>
+<meta name="claude:search" content="Website for Nexus Healthcare Management INC, an Enhanced Care Management (ECM) provider for Medi-Cal members. Visitors read what a lead care manager does, check whether they may qualify, see how to start, and find phone and fax details for referrals. Illustrated with a foothill street, violet mountains and jacaranda trees. Also a care management landing page or healthcare company homepage.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<style>
+/* Foothill morning: apricot sky, jacaranda violet, poppy accent. One highly legible typeface. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15122e);--ink:light-dark(#211a4d,#f1effc);--soft:light-dark(#4c4675,#c3bee6);--sky:light-dark(#ffdcae,#2a2360);--violet:light-dark(#4a3fa3,#3a3185);--lilac:light-dark(#e6e3fa,#221d49);--line:light-dark(#bdb7e4,#4d458c);--poppy:light-dark(#c9430a,#ffa05c);--on:light-dark(#fff,#1c1335)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.015em}h3{font-size:20px;line-height:1.25}p{margin:0;max-width:62ch}
+a{color:inherit}:focus-visible{outline:3px solid var(--poppy);outline-offset:3px}
+.band{padding:clamp(48px,7vw,92px) max(16px,calc((100vw - 1200px)/2),4vw)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border-radius:8px;background:var(--poppy);color:var(--on);font-family:inherit;font-weight:800;font-size:18px;line-height:1.2;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(.92)}
+.plain{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:12px max(16px,calc((100vw - 1200px)/2),4vw);position:relative;z-index:5}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;line-height:1.1;margin-right:auto}
+.logo small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.logo svg{flex:none;width:42px;height:42px}
+nav{display:flex;gap:22px;overflow-x:auto}nav a{flex:none;text-decoration:none;padding:11px 0;font-weight:600;font-size:16px}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;font-size:16px;padding:8px 16px}
+@media(min-width:1000px){header{position:sticky;top:0}}
+@media(max-width:999px){nav{order:3;width:100%}}
+@media(max-width:420px){.logo{font-size:16px}.logo svg{width:34px;height:34px}header .btn{padding:8px 11px;font-size:15px}}
+.hero{background:var(--sky)}
+.hero .say{padding:clamp(32px,5vw,60px) max(16px,calc((100vw - 1200px)/2),4vw) 0;display:grid;gap:18px 56px;position:relative}
+.hero h1{font-size:clamp(36px,5.4vw,60px);letter-spacing:-.025em;max-width:15ch}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:48ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+@media(min-width:860px){.hero .say{grid-template-columns:1.1fr 1fr;align-items:end}}
+.scene{display:block;width:100%;height:clamp(300px,37vw,540px);margin-top:-10px}
+.scene text{font:800 25px "Atkinson Hyperlegible Next",Verdana,sans-serif;text-anchor:middle}
+.scene{--far:light-dark(#b9a9df,#3d3480);--mid:light-dark(#8576c8,#30286b);--near:light-dark(#5c4fb0,#251e58);--jac:light-dark(#7a6bd6,#7567cf);--jac2:light-dark(#9d91ea,#9285e6);--wall:light-dark(#fff6e9,#6a609f);--shade:light-dark(#e9d3bb,#544a88);--glass:light-dark(#a9d6e6,#ffd27a);--roof:light-dark(#2f7a78,#1f5b63);--walk:light-dark(#efe3d6,#443b78);--road:light-dark(#4a4570,#0f0c24);--dark:light-dark(#2a2158,#120e2b);--sun:light-dark(#fff1cf,#f3ecff)}
+</style>
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="9" fill="#4a3fa3"/><path d="M12 31V12l18 18V11" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="4.6" fill="#ffb27a"/><circle cx="30" cy="30" r="4.6" fill="#ffb27a"/></svg><span>Nexus Healthcare<small>Management INC</small></span></a>
+  <nav aria-label="Main"><a href="#help">What we do</a><a href="#qualify">Who qualifies</a><a href="#start">How to start</a><a href="#refer">Refer someone</a><a href="#questions">Questions</a></nav>
+  <a class="btn" href="tel:+16263482116">626-348-2116</a>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="say">
+    <h1>One person to help you with all of your care</h1>
+    <div>
+      <p>Nexus provides Enhanced Care Management (ECM) for Medi-Cal members with complex health and social needs. You get your own care manager, at no cost to you.</p>
+      <div class="go"><a class="btn" href="tel:+16263482116">Call 626-348-2116</a><a class="btn plain" href="#qualify">See if you may qualify</a></div>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A care manager walks with an older man past a clinic, a grocery store, his home and a ride van, below violet mountains and jacaranda trees">
+    <circle cx="1090" cy="140" r="62" fill="var(--sun)"/>
+    <path d="M0 250C90 190 150 200 230 150S360 90 430 130s90 60 170 30 120-90 200-70 120 90 210 90 150-60 230-40 130 60 200 50v370H0z" fill="var(--far)"/>
+    <path d="M0 320c110-60 190-20 290-70s170-50 260 0 150 20 240-20 180-30 270 20 220 10 380-40v350H0z" fill="var(--mid)"/>
+    <path d="M0 390c150-60 280-20 420-50s240 10 400-10 260-30 380 0 160 10 240-10v240H0z" fill="var(--near)"/>
+    <!-- trees behind -->
+    <g id="t"><path d="M612 480c6-60-8-90-24-130M612 440c10-40 26-60 44-80" stroke="var(--dark)" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M500 330c-10-46 34-70 62-60 14-44 84-48 104-8 44-8 72 34 50 66 10 38-44 54-70 36-28 26-76 20-88-4-30 12-58-4-58-30z" fill="var(--jac)"/><path d="M528 300c10-26 38-30 52-18 18-32 62-30 74-2 26-4 42 14 38 30-40-14-60 10-88 2-30 10-54 4-76-12z" fill="var(--jac2)"/></g>
+    <use href="#t" x="575" y="-6"/><use href="#t" x="-590" y="10"/>
+    <!-- groceries -->
+    <path d="M70 300h210v190H70z" fill="var(--wall)"/><path d="M240 300h40v190h-40z" fill="var(--shade)"/><path d="M58 286h234v22H58z" fill="var(--roof)"/><text x="160" y="342" fill="var(--ink)">Groceries</text>
+    <path d="M84 362h140v78H84z" fill="var(--glass)"/><path d="M74 356h160l12 30H62z" fill="#e8622a"/><path d="M106 356h32l-2 30h-36zM170 356h32l8 30h-36z" fill="#fff1dd"/>
+    <path d="M86 440h136v34H86z" fill="var(--roof)"/><g fill="#f2a01f"><circle cx="102" cy="438" r="10"/><circle cx="122" cy="438" r="10"/><circle cx="112" cy="426" r="10"/></g><g fill="#5a9c43"><circle cx="152" cy="436" r="11"/><circle cx="172" cy="436" r="11"/></g><g fill="#d3402a"><circle cx="196" cy="438" r="9"/><circle cx="212" cy="438" r="9"/></g>
+    <!-- clinic -->
+    <path d="M318 236h230v254H318z" fill="var(--wall)"/><path d="M508 236h40v254h-40z" fill="var(--shade)"/><path d="M306 222h254v20H306z" fill="var(--violet)"/>
+    <circle cx="432" cy="268" r="0"/><text x="418" y="284" fill="var(--ink)">Clinic</text><path d="M472 262h10v10h10v10h-10v10h-10v-10h-10v-10h10z" fill="#c9430a"/>
+    <path d="M338 308h50v52h-50zM408 308h50v52h-50zM338 384h50v52h-50z" fill="var(--glass)"/><path d="M408 384h70v106h-70z" fill="var(--violet)"/><path d="M416 392h24v90h-24zM446 392h24v90h-24z" fill="var(--glass)"/>
+    <!-- bungalow -->
+    <path d="M860 350h270v140H860z" fill="var(--wall)"/><path d="M1090 350h40v140h-40z" fill="var(--shade)"/>
+    <path d="M826 362l130-92h140l70 92z" fill="var(--roof)"/><path d="M850 372l84-62 84 62z" fill="var(--wall)"/><path d="M836 378l98-74 98 74-10 8-88-64-88 64z" fill="var(--dark)"/>
+    <text x="934" y="366" fill="var(--ink)">Home</text>
+    <path d="M866 386h18v104h-18zM984 386h18v104h-18z" fill="var(--shade)"/><path d="M858 384h152v10H858z" fill="var(--dark)"/><path d="M910 404h50v86h-50z" fill="#c9430a"/><circle cx="950" cy="450" r="4" fill="#ffe2b8"/><path d="M1028 402h56v46h-56z" fill="var(--glass)"/><path d="M1054 402h5v46h-5z" fill="var(--wall)"/>
+    <g fill="#4e8f4a"><circle cx="1036" cy="482" r="18"/><circle cx="1064" cy="478" r="22"/><circle cx="1094" cy="482" r="18"/></g><g fill="#ff9a3d"><circle cx="1032" cy="474" r="5"/><circle cx="1060" cy="466" r="5"/><circle cx="1080" cy="476" r="5"/><circle cx="1100" cy="474" r="5"/></g>
+    <!-- ground -->
+    <path d="M0 488h1440v44H0z" fill="var(--walk)"/><path d="M0 530h1440v30H0z" fill="var(--road)"/>
+    <g fill="var(--jac2)"><ellipse cx="560" cy="504" rx="8" ry="3"/><ellipse cx="596" cy="514" rx="8" ry="3"/><ellipse cx="640" cy="500" rx="8" ry="3"/><ellipse cx="670" cy="518" rx="8" ry="3"/><ellipse cx="1160" cy="510" rx="8" ry="3"/><ellipse cx="1130" cy="502" rx="8" ry="3"/><ellipse cx="60" cy="506" rx="8" ry="3"/></g>
+    <!-- van -->
+    <ellipse cx="1295" cy="546" rx="130" ry="8" fill="var(--dark)"/><path d="M1180 536V440c0-20 12-32 32-32h130c26 0 36 12 48 40l22 12c8 4 10 10 10 20v56z" fill="#fff6e9"/><path d="M1180 500h242v36h-242z" fill="#e8622a"/><path d="M1330 422h16c16 0 24 12 32 32h-48zM1198 422h54v32h-54zM1262 422h58v32h-58z" fill="var(--glass)"/><text x="1282" y="486" fill="#211a4d">Your ride</text><g fill="#1b1538"><circle cx="1230" cy="536" r="21"/><circle cx="1374" cy="536" r="21"/></g><g fill="#cfc9ee"><circle cx="1230" cy="536" r="9"/><circle cx="1374" cy="536" r="9"/></g>
+    <!-- care manager -->
+    <ellipse cx="745" cy="522" rx="92" ry="7" fill="var(--dark)" opacity=".35"/>
+    <path d="M690 440l-12 76M706 440l16 76" stroke="#2a2158" stroke-width="19" stroke-linecap="round"/><path d="M670 520h22M714 520h22" stroke="#fff6e9" stroke-width="9" stroke-linecap="round"/>
+    <path d="M668 368c0-20 14-28 31-28s31 8 31 28l4 82h-70z" fill="#e8622a"/><path d="M668 368c0-20 14-28 31-28-14 24-16 70-14 110h-21z" fill="#c9430a"/>
+    <path d="M672 370c-14 24-16 40-6 58" stroke="#c9430a" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M652 412h34v44h-34z" fill="#fff6e9"/><path d="M658 424h22M658 434h22M658 444h14" stroke="#4a3fa3" stroke-width="3"/><circle cx="668" cy="430" r="7" fill="#9a5b3a"/>
+    <path d="M692 342l10 40 8-40" stroke="#4a3fa3" stroke-width="3" fill="none"/><path d="M694 382h16v20h-16z" fill="#fff"/><path d="M698 387h8v7h-8z" fill="#4a3fa3"/>
+    <path d="M692 326h16v20h-16z" fill="#8a4f31"/><circle cx="701" cy="308" r="23" fill="#9a5b3a"/><path d="M676 318c-8-36 14-42 28-40 18 0 24 14 20 24-14 0-26-4-32-8 0 14-4 22-4 38-8 2-12-4-12-14z" fill="#241536"/><circle cx="712" cy="308" r="2.6" fill="#241536"/><path d="M708 318q6 5 11 0" stroke="#241536" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <!-- member -->
+    <path d="M776 446l-6 70M794 446l10 70" stroke="#5b5f7d" stroke-width="20" stroke-linecap="round"/><path d="M758 520h22M798 520h22" stroke="#2a2158" stroke-width="10" stroke-linecap="round"/>
+    <path d="M750 382c0-20 16-28 34-28s34 8 34 28l2 74h-72z" fill="#2f7a78"/><path d="M750 382c0-20 16-28 34-28-16 24-16 64-14 102h-22z" fill="#22605f"/><path d="M784 356v100" stroke="#d7efe6" stroke-width="3"/>
+    <path d="M722 374c14 24 24 26 40 22" stroke="#e8622a" stroke-width="15" fill="none" stroke-linecap="round"/><circle cx="764" cy="395" r="8" fill="#9a5b3a"/>
+    <path d="M812 384c14 18 18 30 18 44" stroke="#2f7a78" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M822 432c0-10 20-10 20 0" stroke="#2a2158" stroke-width="6" fill="none"/><path d="M842 432v90" stroke="#2a2158" stroke-width="6" stroke-linecap="round"/><circle cx="832" cy="431" r="8" fill="#e0a77c"/>
+    <path d="M776 340h16v18h-16z" fill="#cf946a"/><circle cx="783" cy="324" r="23" fill="#e0a77c"/><path d="M760 320c-2-26 14-32 26-31 14 0 22 10 21 20-14-6-28-6-38 0 2 8 0 14-2 20z" fill="#eeeaf8"/><path d="M766 334c4 16 30 16 34 0-8 6-24 6-34 0z" fill="#eeeaf8"/><circle cx="774" cy="322" r="2.6" fill="#241536"/><circle cx="788" cy="322" r="2.6" fill="#241536"/>
+  </svg>
+</section>
+
+<style>
+.help{display:grid;gap:36px 72px}
+.help>div>p{margin-top:16px;color:var(--soft)}
+.help dl{margin:0;display:grid;gap:0 48px}
+.help dt{font-weight:800;font-size:20px;line-height:1.25;border-top:2px solid var(--line);padding-top:16px}
+.help dd{margin:6px 0 24px;color:var(--soft)}
+@media(min-width:640px){.help dl{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.help{grid-template-columns:5fr 9fr}}
+</style>
+<section class="band help" id="help">
+  <div><h2>What your care manager does</h2><p>Doctors, prescriptions, rides, forms and housing can feel like separate full-time jobs. Your lead care manager keeps track of them with you and stays your main contact.</p></div>
+  <dl>
+    <div><dt>Gets to know you</dt><dd>Asks about your health, home, family and goals, then writes a care plan with you.</dd></div>
+    <div><dt>Connects your providers</dt><dd>Helps your doctors, specialists, dentist and mental health team work from the same plan.</dd></div>
+    <div><dt>Gets you to appointments</dt><dd>Helps you schedule visits, prepare questions and arrange a ride.</dd></div>
+    <div><dt>Helps after a hospital stay</dt><dd>Works on a safe trip home, follow-up visits and understanding your discharge papers.</dd></div>
+    <div><dt>Explains your health</dt><dd>Goes over your conditions and your doctor’s instructions in plain language.</dd></div>
+    <div><dt>Links you to local help</dt><dd>Looks for food, housing, in-home care and other community programs, and follows up on them.</dd></div>
+    <div><dt>Supports your family</dt><dd>With your permission, includes the relatives and caregivers who help you.</dd></div>
+    <div><dt>Stays in touch</dt><dd>Checks in regularly, in person or by phone, and updates your plan when life changes.</dd></div>
+  </dl>
+</section>
+
+<style>
+.qual{background:var(--lilac)}
+.qual>p{margin:14px 0 30px;font-size:18px}
+.qgrid{display:grid;gap:28px 40px;align-items:start}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:800;font-size:20px;padding:0 0 10px}
+fieldset+fieldset{margin-top:28px}
+.qual label{display:grid;grid-template-columns:28px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}
+.qual input{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--ink);border-radius:5px;background:var(--bg);cursor:pointer}
+.qual input:checked{background:var(--poppy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5L19 7' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E");border-color:var(--poppy)}
+.ans{background:#4a3fa3;color:#fff;border-radius:14px;padding:28px}
+.ans h3{font-size:26px}.ans p{margin:12px 0 20px}.ans small{display:block;margin-top:18px;font-size:15px;line-height:1.5}
+.ans .btn{background:#fff;color:#211a4d}
+@media(min-width:900px){.qgrid{grid-template-columns:8fr 5fr}.ans{position:sticky;top:100px}}
+</style>
+<section class="band qual" id="qualify">
+  <h2>Could you or a loved one qualify?</h2>
+  <p>ECM is for people in a Medi-Cal managed care plan who have a lot going on at once. Check anything that sounds like you or the person you care for.</p>
+  <div class="qgrid">
+    <div>
+      <fieldset><legend>Adults</legend>
+        <label><input type="checkbox" id="q-home"><span>No stable place to live, or about to lose housing, along with a health need</span></label>
+        <label><input type="checkbox" id="q-er"><span>Frequent emergency room visits or hospital stays</span></label>
+        <label><input type="checkbox" id="q-mh"><span>Serious mental health or substance use needs</span></label>
+        <label><input type="checkbox" id="q-jail"><span>Leaving jail or prison, or released in the past 12 months, with a health condition</span></label>
+        <label><input type="checkbox" id="q-ltc"><span>Living at home but at risk of needing a nursing home</span></label>
+        <label><input type="checkbox" id="q-snf"><span>Living in a nursing home and wanting to move back to the community</span></label>
+        <label><input type="checkbox" id="q-preg"><span>Pregnant, or gave birth in the past 12 months</span></label>
+      </fieldset>
+      <fieldset><legend>Children and youth</legend>
+        <label><input type="checkbox" id="k-home"><span>Family without stable housing, or a young person on their own</span></label>
+        <label><input type="checkbox" id="k-er"><span>Frequent emergency room visits or hospital stays</span></label>
+        <label><input type="checkbox" id="k-mh"><span>Serious mental health or substance use needs</span></label>
+        <label><input type="checkbox" id="k-ccs"><span>In California Children’s Services (CCS), with other needs too</span></label>
+        <label><input type="checkbox" id="k-fost"><span>In foster care now or recently, or aged out and under 26</span></label>
+        <label><input type="checkbox" id="k-jail"><span>Leaving a youth correctional facility, or released in the past 12 months</span></label>
+      </fieldset>
+    </div>
+    <div class="ans" aria-live="polite">
+      <h3 id="ah">Not sure? Call us anyway.</h3>
+      <p id="ap">You don’t need to know which group fits. Tell us what is going on and we can talk it through.</p>
+      <a class="btn" href="tel:+16263482116">Call 626-348-2116</a>
+      <small>This is a guide, not a decision. Your health plan decides who is approved, and each group has more detailed rules. State ECM rules change on January 1, 2027. What you check stays on this page and is not sent to us.</small>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps ol{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:0 28px}
+.steps li{position:relative;padding:0 0 30px 64px}
+.steps li b{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--poppy);color:var(--on);display:grid;place-items:center;font-size:21px;z-index:1}
+.steps li::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:4px;background:var(--line)}
+.steps li:last-child::before{display:none}
+.steps li h3{padding-top:9px}.steps li p{margin-top:8px;color:var(--soft)}
+@media(min-width:900px){.steps ol{grid-template-columns:repeat(4,1fr)}.steps li{padding:62px 0 0}.steps li::before{left:0;right:-28px;top:20px;bottom:auto;width:auto;height:4px}}
+</style>
+<section class="band steps" id="start">
+  <h2>How to start</h2>
+  <ol>
+    <li><b>1</b><h3>Call us</h3><p>You, a family member, or someone who helps you can call. Have your Medi-Cal or health plan card nearby if you can.</p></li>
+    <li><b>2</b><h3>Your plan reviews it</h3><p>We help get your request to your Medi-Cal health plan. The plan checks whether you qualify.</p></li>
+    <li><b>3</b><h3>Meet your care manager</h3><p>If you are approved and say yes, you meet at a place that works for you, such as home, a clinic or a shelter.</p></li>
+    <li><b>4</b><h3>Make your plan</h3><p>Together you choose what to work on first. Your care manager checks in until you are ready for less support.</p></li>
+  </ol>
+</section>
+
+<style>
+.refer{background:#4a3fa3;color:#fff}
+.rg{display:grid;gap:36px 72px}
+.refer p{margin-top:14px}
+.fax{margin:28px 0 0;display:grid;gap:18px}.fax dt{font-size:17px}.fax dd{margin:0;font-weight:800;font-size:clamp(34px,4.6vw,52px);line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.sheet{background:#fff;color:#211a4d;border-radius:4px;padding:clamp(20px,3vw,34px)}
+.sheet h3{font-size:22px}
+.sheet pre{font:inherit;white-space:pre-wrap;margin:14px 0 20px;line-height:1.75}
+.sheet .btn{background:#4a3fa3;color:#fff}
+.sheet span{display:block;margin-top:10px;font-size:15px;min-height:24px}
+@media(min-width:900px){.rg{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band refer" id="refer">
+  <div class="rg">
+    <div>
+      <h2>Refer a patient or client</h2>
+      <p>For clinics, hospitals, discharge planners, social workers and community groups. Fax the referral details, or call to talk it over first.</p>
+      <dl class="fax"><div><dt>Fax</dt><dd>626-447-0403</dd></div><div><dt>Phone</dt><dd>626-348-2116</dd></div></dl>
+      <p>Please tell the person you are referring them, so they know to expect a call.</p>
+    </div>
+    <div class="sheet">
+      <h3>What to put on the fax</h3>
+      <pre id="tpl">To: Nexus Healthcare Management INC, fax 626-447-0403
+Re: Enhanced Care Management (ECM) referral
+
+Member name:
+Date of birth:
+Medi-Cal ID (CIN):
+Medi-Cal health plan:
+Phone and best time to call:
+Preferred language:
+Reason for referral:
+Current needs (medical, mental health, housing, food):
+Urgent dates (discharge, appointments):
+Does the member know about this referral?
+
+Referred by (name, organization, phone, fax):</pre>
+      <button class="btn" id="cp" type="button">Copy this outline</button><span id="cm" role="status"></span>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq dl{margin:34px 0 0;display:grid;gap:30px 64px}
+.faq dt{font-weight:800;font-size:20px;line-height:1.25}.faq dd{margin:8px 0 0;color:var(--soft);max-width:58ch}
+@media(min-width:760px){.faq dl{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band faq" id="questions">
+  <h2>Common questions</h2>
+  <dl>
+    <div><dt>Does it cost anything?</dt><dd>No. ECM is a Medi-Cal benefit, and there is no cost to members who are approved.</dd></div>
+    <div><dt>Will I lose my doctor?</dt><dd>No. ECM is added to the care you already have. Your care manager works with your doctors and does not replace them.</dd></div>
+    <div><dt>Do I have to join?</dt><dd>No. ECM is your choice. You can say no, and you can stop at any time without losing your Medi-Cal.</dd></div>
+    <div><dt>Can I ask for ECM for a family member?</dt><dd>Yes. Families can ask on a member’s behalf. We will need the member’s agreement before we begin.</dd></div>
+    <div><dt>What if I have both Medicare and Medi-Cal?</dt><dd>It depends on your plan, which may already give you a care manager. Call us with your plan’s name and we can help you find out.</dd></div>
+    <div><dt>What if I’m not in a Medi-Cal health plan?</dt><dd>ECM is only offered through Medi-Cal managed care plans. If you don’t know what you have, your Medi-Cal and plan cards are the best place to look.</dd></div>
+  </dl>
+</section>
+
+<style>
+.end{background:var(--sky);display:grid;gap:28px 72px}
+.end h2{max-width:16ch}.end p{margin-top:12px}
+.num{display:block;font-weight:800;font-size:clamp(42px,7vw,84px);line-height:1;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.sos{border-top:2px solid var(--ink);padding-top:18px}
+@media(min-width:900px){.end{grid-template-columns:1fr auto;align-items:end}.sos{grid-column:1/-1}}
+footer{background:#211a4d;color:#f1effc;font-size:15px;display:grid;gap:22px 72px;padding-block:44px!important}
+footer strong{font-size:18px}
+@media(min-width:800px){footer{grid-template-columns:1fr 2fr}}
+</style>
+<section class="band end" id="contact">
+  <div><h2>Talk to someone about ECM</h2><p>Call for yourself or for someone you care about.</p></div>
+  <div><a class="num" href="tel:+16263482116">626-348-2116</a><p>Fax 626-447-0403</p></div>
+  <p class="sos"><strong>In an emergency, call 911.</strong> For a mental health or substance use crisis, call or text 988, any time.</p>
+</section>
+</main>
+<footer class="band">
+  <div><strong>Nexus Healthcare Management INC</strong><br>Phone 626-348-2116<br>Fax 626-447-0403</div>
+  <p>Nexus Healthcare Management INC provides care coordination. It does not replace medical care or give medical advice. Medi-Cal health plans decide ECM eligibility. Read about ECM from the <a href="https://www.dhcs.ca.gov/">California Department of Health Care Services</a>.<br><br>© 2026 Nexus Healthcare Management INC</p>
+</footer>
+
+<script>
+{
+  const $=i=>document.getElementById(i), boxes=[...document.querySelectorAll('.qual input')];
+  const show=()=>{
+    const n=boxes.filter(b=>b.checked).length;
+    $('ah').textContent=n?'ECM may be a fit. Let’s talk.':'Not sure? Call us anyway.';
+    $('ap').textContent=n?`You checked ${n} ${n>1?'things':'thing'} that ECM is meant to help with. Call us and we can go over the next step with you.`:'You don’t need to know which group fits. Tell us what is going on and we can talk it through.';
+  };
+  const hot=window.claude?.hot, start=d=>{boxes.forEach(b=>{if(d?.on?.includes(b.id))b.checked=true});show()};
+  boxes.forEach(b=>b.addEventListener('change',show));
+  hot?.snapshot?.(()=>({on:boxes.filter(b=>b.checked).map(b=>b.id)}));
+  hot?.ready?hot.ready(start):start(hot?.data);
+  $('cp').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText($('tpl').textContent);$('cm').textContent='Copied. Paste it into your fax or letter.'}
+    catch{const r=document.createRange();r.selectNodeContents($('tpl'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cm').textContent='Selected. Press Ctrl+C or Command+C to copy.'}
+  });
+}
+</script>
+</body>
+</html>
